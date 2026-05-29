@@ -1,0 +1,25 @@
+{
+  "name": "openclaw-xhigh-guard",
+  "version": "0.1.0",
+  "description": "Idempotent guard that keeps OpenClaw/pi-ai custom OpenAI-compatible models from clamping declared xhigh thinking to high.",
+  "type": "module",
+  "bin": {
+    "openclaw-xhigh-guard": "./openclaw-xhigh-guard.mjs"
+  },
+  "scripts": {
+    "check": "node --check openclaw-xhigh-guard.mjs",
+    "selftest": "node openclaw-xhigh-guard.mjs --selftest"
+  },
+  "keywords": [
+    "openclaw",
+    "pi-ai",
+    "xhigh",
+    "reasoning",
+    "thinking"
+  ],
+  "author": "XXV.CC",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
